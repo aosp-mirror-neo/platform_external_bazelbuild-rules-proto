@@ -1,0 +1,21 @@
+name: "rules_proto"
+description:
+    "This repository contains Starlark implementation of Protobuf rules in "
+    "Bazel. "
+    " "
+    "For a high-level overview of using Protocol Buffers and gRPC with Bazel, "
+    "see https://bazel-contrib.github.io/SIG-rules-authors/proto-grpc.html. "
+    " "
+    "For the list of Proto rules, see the Bazel documentation."
+
+third_party {
+  homepage: "https://github.com/bazelbuild/rules_proto"
+  identifier  {
+    type: "Git"
+    value: "https://github.com/bazelbuild/rules_proto"
+    primary_source: true
+  }
+  version: "d4c3498677e7fbda6f717585276ea4d8b75acec0"
+  last_upgrade_date { year: 2024 month: 2 day: 29 }
+  license_type: NOTICE
+}
